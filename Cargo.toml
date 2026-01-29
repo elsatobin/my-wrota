@@ -1,0 +1,31 @@
+[package]
+name = "wrota"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "secrets management for nixos, designed for zero-touch embedded deployments"
+repository = "https://github.com/karol-broda/wrota"
+keywords = ["nix", "nixos", "secrets", "age", "encryption"]
+categories = ["command-line-utilities", "cryptography"]
+readme = "README.md"
+
+[dependencies]
+age = { version = "0.11.2", features = ["armor", "ssh"] }
+secrecy = { version = "0.10.3", features = ["serde"] }
+zeroize = "1.8.2"
+anyhow = "1.0.100"
+clap = { version = "4.5.55", features = ["derive"] }
+directories = "6.0.0"
+hex = "0.4.3"
+rand = "0.9.2"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9.34"
+ssh-key = { version = "0.6.7", features = ["ed25519", "encryption"] }
+tempfile = "3.24.0"
+thiserror = "2.0.18"
+toml = { version = "0.9.11", features = ["parse", "display"] }
+
+[dev-dependencies]
+tempfile = "3.24.0"
+walkdir = "2.5.0"
